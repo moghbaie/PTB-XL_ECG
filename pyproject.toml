@@ -1,0 +1,26 @@
+[project]
+name = "ecg"
+version = "0.1.0"
+description = "AF and rhythm detection on PTB-XL with clinical evaluation and report backtesting"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy==2.5.5",
+  "pandas==3.1.2",
+  "wfdb==6.1.0",
+  "matplotlib",
+  "pyyaml",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "jupyter", "nbconvert", "nbformat", "ipykernel"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["data: needs the downloaded PTB-XL data in data/"]

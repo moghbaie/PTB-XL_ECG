@@ -1,0 +1,10 @@
+data/
+.venv/
+logs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# large generated QC files (summaries live in the notebooks)
+results/qc/step01_checksums.csv

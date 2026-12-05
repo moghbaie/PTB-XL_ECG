@@ -1,0 +1,14 @@
+,pass
+ptb-xl checksums all ok,True
+ptb-xl-plus checksums all ok,True
+no unexpected files,True
+"record count = 21,799",True
+"patient count = 18,869",True
+ecg_id unique,True
+all 100 Hz files present,True
+RECORDS matches database,True
+sample shape 1000x12,True
+sample fs = 100,True
+sample lead names standard,True
+sample no NaN,True
+sample units mV,True
