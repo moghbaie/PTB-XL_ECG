@@ -1,0 +1,37 @@
+ecg_id,task_a,rhythm_codes,strat_fold,report
+181,,,4,"ventrikulÄr(a) extrasystoli(er) fÖrmaksflimmer med hÖg kammarfrekvens extrem vÄnster el-axel avvikande qrs(t) fÖrlopp    anterior infarkt     mÖjligen fÄrsk    inferior infarkt     sannolikt Äldre st-t sÄnkning, sÅsom vid    hÖg lateral ischemi eller vÄns"
+386,,,9,fÖrmaksflimmer med hÖg kammarfrekvens vÄnster el-axel vÄnster kammarhypertrofi
+517,,,4,fÖrmaksflimmer med hÖg kammarfrekvens extrem vÄnster el-axel vÄnstersidigt skÄnkelblock
+1456,,,10,"fÖrmaksflimmer med hÖg kammarfrekvens utbredda st- sÄnkningar anteriort, lateralt och inferiort sÅsom vid pÅgÅende ischemi nytillkommit sedan 910305"
+1877,OTHER,STACH,6,"premature atrial contraction(s). sinus tachycardia. incomplete right bundle branch block. minor non-specific st-t wave changes. compared with tracing of 4:7:92, rhythm was previously    atrial fibrillation."
+2273,AF,AFIB,9,vorhofflattern steiltyp ekg pathologisch
+2457,SR,SR,4,"sinus rhythm. left axis deviation. left anterior fascicular block. non-specific st-t wave changes. compared with tracing of 27:1:92, it is very similar  except that atrial fibrillation has reverted to sinus    rhythm."
+2516,,,4,"fÖrmaksflimmer med hÖg kammarfrekvens lÅga qrs amplituder i extremitetsavledningarna st-t sÄnkning, sÅsom vid    anterolateral ischemi eller vÄnster belastning"
+2583,,,1,"fÖrmaksflimmer med hÖg kammarfrekvens vÄnster el-axel t-fÖrÄndring, sÅsom vid    hÖg lateral myokardaffektion"
+2823,AF,AFIB,8,llt supraventr. tachyarrhythmie vorhofflattern 2:1 - 3:1 vollstÄndiger linksschenkelblock pathologisches ekg
+3481,SR,SR,1,"sinus rhythm. compared with tracing of 24:9:91, rhythm was  previously atrial fibrillation. the previously inverted t waves are now upright and  apart from general t wave flattening the present  tracing does not show any definite pathology. Edit: NDT, (NDT)"
+3784,,,9,fÖrmaksflimmer med hÖg kammarfrekvens svÅrbestÄmmbar el-axel lÅga qrs amplituder i extremitetsavledningarna ospecifikt skÄnkelblock avvikande qrs(t) fÖrlopp    lateral myokardskada bÖr ÖvervÄgas
+5840,,,7,fÖrmaksflimmer med hÖg kammarfrekvens vÄnstersidigt skÄnkelblock
+5848,,,9,fÖrmaksflimmer/blokkerad fÖrmaksfladder med hÖg kammarfrekvens. vÄnster el-axel eljest inget sÄkert patologiskt
+5884,,,6,"ventrikulÄr(a) extrasystoli(er) fÖrmaksflimmer med hÖg kammarfrekvens inkomplett vÄnstersidigt skÄnkelblock st & t abnormal, ÖvervÄg fÄrsk    inferior peri- eller myokardskada"
+6122,SR,SR,3,"sinus rhythm. st segments are depressed in i, avl, v3-6. t waves are low or flat in i, avl, v5,6. this may be due to lv strain or ischaemia. compared with tracing of 21:4:92, rhythm was    previously atrial fibrillation. st-t wave changes are now less mar"
+6329,OTHER,STACH,9,"premature ventricular contraction(s). sinus tachycardia. compared with tracing of 25:6,92, rhythm was    previously atrial fibrillation. st-t wave changes persist in inferior and lateral leads."
+6666,AF,AFIB,10,"vorhofflattern mit unterschiedlicher ueberleitung lagetyp normal    anteroseptaler infarkt     wahrscheinlich alt ventr. extrasystolen uniform, r auf t kammerhypertrophie lvh ,sicher pathologisch"
+7829,,,9,fÖrmaksflimmer med hÖg kammarfrekvens extrem vÄnster el-axel ospecifikt inkomplett skÄnkelblock avvikande qrs(t) fÖrlopp    hÖg lateral infarkt bÖr ÖvervÄgas
+7909,AF,AFIB,3,"normokardes voehofflimmern lagetyp normal st-senkung in i,ii,avl,v5-6 digitalisverÄnderung"
+8169,AF,AFIB,6,tachykardes vorhofflattern llt vd. a. intermitt. av-block 2. grades st-senkung in v3-v5   pathologisches ekg
+8640,SR,SR,5,"sinus rhythm. voltages are high in chest leads suggesting lvh. compared with submitted tracing dated 27:7:92. rhythm was previously atrial fibrillation with rapid    ventricular response (102/min). there is now sinus rhythm. t waves were inverted in i, ii"
+9921,,,5,"fÖrmaksflimmer med hÖg kammarfrekvens extrem vÄnster el-axel avvikande qrs(t) fÖrlopp    inferior infarkt     sannolikt Äldre st-t sÄnkning, sÅsom vid    anteroseptal ischemi eller vÄnster belastning"
+9926,,,9,ventrikulÄr(a) extrasystoli(er) fÖrmaksflimmer med hÖg kammarfrekvens hÖgersidigt skÄnkelblock
+10044,AF,AFIB,8,"am ehesten vorhofflattern mit 3:1 + 4 :1                lagetyp normal schenkelblock partiell rechts moeglich                  intraventr. leitungsstoerung                            infarkt anteroseptal chronisch moeglich                 st- senkung i, i"
+11571,SR,SR,2,"sinusrhythmus lagetyp normal intraventr- leitungsstÖrung in iii,avf,avl st-hebung in i,ii,avf,v1-v6 st-senkung in avl verglichen mit 28.12.93 kein vorhofflimmern mehr ischÄmie rÜcklÄufig path. ekg"
+12244,AF,AFIB,5,vorhofflattern 2:1 - 3:1 ueberleitung steilagetyp path. repolarisation:st-hebung v2                      st-senkung muldenfÖrmig v5-6                                      bis digitalis      pathologisches ekg
+15793,,,7,fÖrmaksflimmer med hÖg kammarfrekvens extrem vÄnster el-axel ospecifikt skÄnkelblock vÄnster kammarhypertrofi avvikande qrs(t) fÖrlopp    inferior infarkt bÖr ÖvervÄgas
+15816,,,7,"fÖrmaksflimmer med hÖg kammarfrekvens extrem vÄnster el-axel vÄnster anteriort hemiblock st & t abnormal, ÖvervÄg fÄrsk    anterior peri- eller myokardskada"
+15840,,,8,"ventrikulÄr(a) extrasystoli(er) fÖrmaksflimmer med hÖg kammarfrekvens vÄnster el-axel lÅga qrs amplituder i extremitetsavledningarna st-t sÄnkning, sÅsom vid    anterolateral ischemi eller vÄnster belastning t-fÖrÄndring, sÅsom vid    anterior myokardaffe"
+16311,AF,AFIB,7,"tachykardes vorhofflattern mllt akuter inferiorer infarkt mÖglich st-hebung Über ii,iii,avf st-senkung Über v1-v4"
+16408,SR,SR,4,"sinus rhythm. prolonged pr interval. compared with tracing of earlier today. atrial fibrillation has reverted to sinus rhythm. st segments are depressed in i, ii, v4,5,6. non-specific but consistent with myocardial ischaemia and digitalis effect."
+17769,SR,SR,5,"sinus rhythm. premature atrial contraction(s). compared with tracing of 21:4:92, the atrial  fibrillation has reverted to sinus rhythm. st-t wave changes persist in chest leads. t waves are flat or slightly inverted in limb leads. myocardial ischaemia is "
+18166,SR,SR,5,"sinus rhythm. compared with tracing of 18:7:92, rhythm was    previously atrial fibrillation. t waves are now flat rather than inverted in ii. t wave flattening persists in v4,5,6. myocardial ischaemia is likely."
+18266,SR,SR,10,sinus rhythm. compared with tracing of 28:7:92. rhythm was previously atrial fibrillation with rapid    ventricular response. st-t wave changes have resolved. q waves in inferior leads are probably normal.
+19216,AF,AFIB,1,normo-bis tachykardes vonrhofflimmern llt linksschenkelblock schlechte r-progression Über vorderwand digitalisverÄnderung

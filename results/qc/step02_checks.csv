@@ -1,0 +1,9 @@
+,pass
+all scp codes known,True
+AF test fold >= 100,True
+AFIB+AFLT -> AF,True
+AFLT alone -> OTHER,True
+no NaN in any signal,True
+Task A counts sum = labelled records,True
+af == task_a AF,True
+SR means SR only,True
