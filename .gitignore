@@ -1,6 +1,6 @@
-data/
+/data/
 .venv/
-logs/
+/logs/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
@@ -8,3 +8,4 @@ __pycache__/
 
 # large generated QC files (summaries live in the notebooks)
 results/qc/step01_checksums.csv
+*.egg-info/
