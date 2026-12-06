@@ -1,0 +1,7 @@
+,patient,patient,patient,record,record,record
+split,train,val,test,train,val,test
+task_a,,,,,,
+AF,1211,151,152,1211,151,152
+OTHER,2267,282,280,2267,282,280
+SR,13354,1667,1666,13354,1667,1666
+excluded,586,83,100,586,83,100

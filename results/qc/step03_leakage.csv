@@ -1,0 +1,4 @@
+,n_test_records,pct_test_records_patient_in_train,pct_test_patients_in_train,pct_test_records_recording_in_train,pct_test_crops_recording_in_train
+patient,2198.0,0.0,0.0,0.0,0.0
+record,2198.0,20.34,19.67,0.0,0.0
+crop,7537.0,99.68,99.66,99.51,99.18

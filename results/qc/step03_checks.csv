@@ -1,0 +1,8 @@
+,pass
+splits reproducible from seed,True
+different seed -> different split,True
+record split matches patient split class counts,True
+patient split: 0 shared patients,True
+record split leaks patients,True
+crop split leaks recordings (>90% of test crops),True
+"manifest has seeds 0,1,2 for record and crop",True

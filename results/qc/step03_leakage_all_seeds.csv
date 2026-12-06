@@ -1,0 +1,8 @@
+split,train,val,test,n_test_records,pct_test_records_patient_in_train,pct_test_patients_in_train,pct_test_records_recording_in_train,pct_test_crops_recording_in_train,pct_test_AF_with_AF_patient_in_train
+patient,17418,2183,2198,2198,0.0,0.0,0.0,0.0,
+record_seed0,17418,2183,2198,2198,20.34,19.67,0.0,0.0,34.9
+record_seed1,17418,2183,2198,2198,20.02,19.43,0.0,0.0,30.9
+record_seed2,17418,2183,2198,2198,19.84,18.74,0.0,0.0,22.4
+crop_seed0,69672,8732,8792,7537,99.68,99.66,99.51,99.18,
+crop_seed1,69672,8732,8792,7557,99.7,99.68,99.58,99.28,
+crop_seed2,69672,8732,8792,7554,99.71,99.69,99.67,99.44,

@@ -1,0 +1,115 @@
+{
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "crop_len_samples": 250,
+  "splits": {
+    "patient": {
+      "sha256": "1477cb2855bf592f4236f2b450dde2da51da9d281349c68780128f056686bf00",
+      "counts": {
+        "train": 17418,
+        "val": 2183,
+        "test": 2198
+      },
+      "leakage": {
+        "n_test_records": 2198,
+        "pct_test_records_patient_in_train": 0.0,
+        "pct_test_patients_in_train": 0.0,
+        "pct_test_records_recording_in_train": 0.0,
+        "pct_test_crops_recording_in_train": 0.0
+      }
+    },
+    "record_seed0": {
+      "sha256": "b20bfc186959a162bac7f53ce0f17ad523a4a44d4304dd76465f1a6fa23fcbef",
+      "counts": {
+        "train": 17418,
+        "val": 2183,
+        "test": 2198
+      },
+      "leakage": {
+        "n_test_records": 2198,
+        "pct_test_records_patient_in_train": 20.336669699727025,
+        "pct_test_patients_in_train": 19.672897196261683,
+        "pct_test_records_recording_in_train": 0.0,
+        "pct_test_crops_recording_in_train": 0.0
+      }
+    },
+    "record_seed1": {
+      "sha256": "ea519b9781b4557ac1deacaa745fb5a51c6f41d071acf469f70cda71e51cd62f",
+      "counts": {
+        "train": 17418,
+        "val": 2183,
+        "test": 2198
+      },
+      "leakage": {
+        "n_test_records": 2198,
+        "pct_test_records_patient_in_train": 20.01819836214741,
+        "pct_test_patients_in_train": 19.42645698427382,
+        "pct_test_records_recording_in_train": 0.0,
+        "pct_test_crops_recording_in_train": 0.0
+      }
+    },
+    "record_seed2": {
+      "sha256": "1bae88d598bee89f6c80c7632be046e3244c4c5f3c3dc933531f15020649b2a8",
+      "counts": {
+        "train": 17418,
+        "val": 2183,
+        "test": 2198
+      },
+      "leakage": {
+        "n_test_records": 2198,
+        "pct_test_records_patient_in_train": 19.836214740673338,
+        "pct_test_patients_in_train": 18.738404452690165,
+        "pct_test_records_recording_in_train": 0.0,
+        "pct_test_crops_recording_in_train": 0.0
+      }
+    },
+    "crop_seed0": {
+      "sha256": "c9861b1203387da64100fda11b31d80d96dca3742044b833db126476e060b17e",
+      "counts": {
+        "train": 69672,
+        "val": 8732,
+        "test": 8792
+      },
+      "leakage": {
+        "n_test_records": 7537,
+        "pct_test_records_patient_in_train": 99.6815709168104,
+        "pct_test_patients_in_train": 99.66187658495352,
+        "pct_test_records_recording_in_train": 99.50908849674937,
+        "pct_test_crops_recording_in_train": 99.18107370336669
+      }
+    },
+    "crop_seed1": {
+      "sha256": "92e7ec2856f5a0fcabf19d59debd16359dd8e0e777cef07ddf8b1b11d72b048a",
+      "counts": {
+        "train": 69672,
+        "val": 8732,
+        "test": 8792
+      },
+      "leakage": {
+        "n_test_records": 7557,
+        "pct_test_records_patient_in_train": 99.69564642053726,
+        "pct_test_patients_in_train": 99.67701165566633,
+        "pct_test_records_recording_in_train": 99.57655154161704,
+        "pct_test_crops_recording_in_train": 99.28343949044586
+      }
+    },
+    "crop_seed2": {
+      "sha256": "736e52c0d5ffe779504f7aba753f7bb294351c06fe61eb79c2dc22356033f5d1",
+      "counts": {
+        "train": 69672,
+        "val": 8732,
+        "test": 8792
+      },
+      "leakage": {
+        "n_test_records": 7554,
+        "pct_test_records_patient_in_train": 99.70876356897008,
+        "pct_test_patients_in_train": 99.68944099378882,
+        "pct_test_records_recording_in_train": 99.66904951019328,
+        "pct_test_crops_recording_in_train": 99.44267515923568
+      }
+    }
+  }
+}

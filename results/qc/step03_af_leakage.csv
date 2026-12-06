@@ -1,0 +1,5 @@
+task_a,n test records,% patient has any train record,% patient has an AF train record
+AF,152,42.8,34.9
+OTHER,280,23.2,1.8
+SR,1666,17.8,1.1
+excluded,100,21.0,1.0
