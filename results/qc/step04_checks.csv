@@ -1,0 +1,4 @@
+,pass
+no age > 90 after privacy-code fix,True
+AF test records in both quality groups >= 20,True
+human reports in folds 9-10 >= 1000,True

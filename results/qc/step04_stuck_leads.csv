@@ -1,0 +1,4 @@
+ecg_id,stuck leads,task_a,strat_fold,quality_group,electrodes_problems
+12722,"V5,V6",OTHER,2,noisy,"v4, v5"
+19299,V6,SR,8,noisy,"V3,V4-V6"
+20045,V6,OTHER,1,noisy,V5
